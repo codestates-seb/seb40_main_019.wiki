@@ -9,4 +9,5 @@
 	<li><a href="https://www.notion.so/codestates/Flow-chart-e52a934e6f4e49ce9a37dd86de6b4afa" target='_blank'>UserFlow</a></li>
 	<li><a href="https://www.figma.com/file/8jWU5gNupBcBIKvKwdogTY/%EB%A9%94%EC%9D%B8%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=16%3A147" target='_blank'>Figma</a></li>
 	<li><a href="https://www.notion.so/codestates/ERD-8110a7153e164e8590073167eb5a5adb" target='_blank'>ERD</a></li>
+<li><a href="https://github.com/codestates-seb/seb40_main_019/wiki/%F0%9F%94%A7-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D" target='_blank'>기술스택</a></li>
 </ul>
