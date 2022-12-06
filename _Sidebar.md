@@ -1,5 +1,12 @@
 ## 🐶Luxmeal
 
+### 🤙 팀규칙
+<ul>
+	<li><a href="https://github.com/codestates-seb/seb40_main_019/wiki/%F0%9F%93%91-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98" target='_blank'>Git 커밋 컨벤션</a></li>
+<li><a href="https://github.com/codestates-seb/seb40_main_019/wiki/%F0%9F%A4%99-%ED%8C%80-%EA%B7%9C%EC%B9%99" target='_blank'>팀 규칙</a></li>
+<li><a href="https://github.com/codestates-seb/seb40_main_019/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB-%5BBE%5D-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98" target='_blank'>[BE] 코딩 컨벤션</a></li>
+</ul>
+
 ### 📜 문서
 <ul>
 	<li><a href="https://www.notion.so/codestates/40-Team019-LUXMEAL-3910653031a143bf9631d345eee7d642" target='_blank'>프로젝트 노션 페이지</a></li>
